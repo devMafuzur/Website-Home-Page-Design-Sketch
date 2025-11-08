@@ -1,0 +1,824 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quality Home Appliances - Premium Kitchen & Home Solutions</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#2563eb',
+secondary: '#1e40af'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+}
+}
+}
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+.parallax-bg {
+background-attachment: fixed;
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+}
+.count-up {
+transition: all 0.3s ease;
+}
+.carousel-container {
+scroll-behavior: smooth;
+}
+.custom-checkbox {
+appearance: none;
+width: 1.25rem;
+height: 1.25rem;
+border: 2px solid #d1d5db;
+border-radius: 4px;
+background-color: white;
+cursor: pointer;
+position: relative;
+}
+.custom-checkbox:checked {
+background-color: #2563eb;
+border-color: #2563eb;
+}
+.custom-checkbox:checked::after {
+content: '✓';
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+color: white;
+font-size: 0.875rem;
+font-weight: bold;
+}
+.custom-radio {
+appearance: none;
+width: 1.25rem;
+height: 1.25rem;
+border: 2px solid #d1d5db;
+border-radius: 50%;
+background-color: white;
+cursor: pointer;
+position: relative;
+}
+.custom-radio:checked {
+border-color: #2563eb;
+}
+.custom-radio:checked::after {
+content: '';
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+width: 0.5rem;
+height: 0.5rem;
+background-color: #2563eb;
+border-radius: 50%;
+}
+</style>
+</head>
+<body class="bg-white">
+<!-- Header -->
+<header class="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<!-- Logo -->
+<div class="flex-shrink-0">
+<img src="https://static.readdy.ai/image/02fde3b4eac2bf00b6cd4027ed670d09/2d890a95f7bf634fad2a26488721161d.jpeg" alt="QHA Quality Home Appliances" class="h-10 w-auto">
+</div>
+<!-- Search Bar -->
+<div class="flex-1 max-w-lg mx-8">
+<div class="relative">
+<input type="text" placeholder="Search products..." class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-search-line text-gray-400"></i>
+</div>
+</div>
+</div>
+</div>
+<!-- Navigation -->
+<nav class="hidden lg:flex items-center space-x-8">
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">About</a>
+<div class="relative group">
+<button class="text-gray-700 hover:text-primary transition-colors flex items-center">
+Products
+<div class="w-4 h-4 flex items-center justify-center ml-1">
+<i class="ri-arrow-down-s-line"></i>
+</div>
+</button>
+<div class="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-lg border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+<a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Washers & Dryers</a>
+<a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Refrigerators</a>
+<a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Cooking</a>
+<a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Dishwasher</a>
+<a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Air Conditions</a>
+<a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Clearance</a>
+</div>
+</div>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">Brand</a>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">Rebates</a>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">Resources</a>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+</div>
+<!-- Phone CTA -->
+<div class="flex items-center">
+<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-secondary transition-colors whitespace-nowrap flex items-center">
+<div class="w-4 h-4 flex items-center justify-center mr-2">
+<i class="ri-phone-line"></i>
+</div>
+(555) 123-4567
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative h-screen overflow-hidden">
+<div class="absolute inset-0 parallax-bg" style="background-image: url('https://readdy.ai/api/search-image?query=Modern%20luxury%20kitchen%20with%20stainless%20steel%20appliances%20including%20refrigerator%20washer%20dryer%20cooking%20range%20dishwasher%20in%20contemporary%20home%20setting%20with%20clean%20white%20countertops%20marble%20backsplash%20and%20warm%20ambient%20lighting%20creating%20professional%20showroom%20atmosphere&width=1920&height=1080&seq=hero001&orientation=landscape')"></div>
+<div class="absolute inset-0 bg-black bg-opacity-40"></div>
+<div class="relative z-10 h-full flex items-center">
+<div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center text-white">
+<h1 class="text-5xl lg:text-6xl font-bold mb-6 leading-tight">Premium Home Appliances<br>for Modern Living</h1>
+<p class="text-xl lg:text-2xl mb-8 max-w-3xl mx-auto">Discover quality kitchen and home appliances that transform your daily routines into exceptional experiences</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-secondary transition-colors text-lg font-semibold whitespace-nowrap">Shop Now</button>
+<button class="border-2 border-white text-white px-8 py-4 !rounded-button hover:bg-white hover:text-gray-900 transition-colors text-lg font-semibold whitespace-nowrap">View Catalog</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission Section -->
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Our Mission & Values</h2>
+<p class="text-lg text-gray-700 mb-6">At Quality Home Appliances, we're committed to delivering exceptional products that enhance your home life. Our mission is to provide premium appliances that combine cutting-edge technology with reliable performance.</p>
+<div class="space-y-4">
+<div class="flex items-center">
+<div class="w-6 h-6 flex items-center justify-center mr-3">
+<i class="ri-check-line text-primary text-xl"></i>
+</div>
+<span class="text-gray-700 font-medium">Uncompromising Quality Standards</span>
+</div>
+<div class="flex items-center">
+<div class="w-6 h-6 flex items-center justify-center mr-3">
+<i class="ri-check-line text-primary text-xl"></i>
+</div>
+<span class="text-gray-700 font-medium">Fast & Reliable Service</span>
+</div>
+<div class="flex items-center">
+<div class="w-6 h-6 flex items-center justify-center mr-3">
+<i class="ri-check-line text-primary text-xl"></i>
+</div>
+<span class="text-gray-700 font-medium">Expert Installation & Support</span>
+</div>
+</div>
+</div>
+<div class="relative">
+<img src="https://readdy.ai/api/search-image?query=Professional%20appliance%20technician%20installing%20modern%20stainless%20steel%20kitchen%20appliances%20in%20contemporary%20home%20with%20tools%20and%20equipment%20clean%20organized%20workspace%20showing%20quality%20service%20and%20expertise&width=600&height=400&seq=mission001&orientation=landscape" alt="Our Mission" class="rounded-2xl shadow-lg object-cover w-full h-96">
+</div>
+</div>
+</div>
+</section>
+<!-- Browse by Category -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Browse by Category</h2>
+<p class="text-lg text-gray-600 max-w-2xl mx-auto">Explore our comprehensive range of premium home appliances designed to meet all your household needs</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Washers & Dryers -->
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group cursor-pointer">
+<div class="aspect-w-16 aspect-h-12 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=Modern%20white%20front-loading%20washer%20and%20dryer%20set%20in%20clean%20laundry%20room%20with%20stainless%20steel%20accents%20contemporary%20design%20energy%20efficient%20appliances%20premium%20quality&width=400&height=300&seq=cat001&orientation=landscape" alt="Washers & Dryers" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Washers & Dryers</h3>
+<p class="text-gray-600 mb-4">Energy-efficient laundry solutions for every home</p>
+<button class="text-primary font-medium hover:text-secondary transition-colors">Explore Category →</button>
+</div>
+</div>
+<!-- Refrigerators -->
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group cursor-pointer">
+<div class="aspect-w-16 aspect-h-12 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=Stainless%20steel%20french%20door%20refrigerator%20with%20ice%20maker%20and%20water%20dispenser%20in%20modern%20kitchen%20setting%20premium%20appliance%20with%20LED%20lighting%20and%20smart%20features&width=400&height=300&seq=cat002&orientation=landscape" alt="Refrigerators" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Refrigerators</h3>
+<p class="text-gray-600 mb-4">Keep your food fresh with advanced cooling technology</p>
+<button class="text-primary font-medium hover:text-secondary transition-colors">Explore Category →</button>
+</div>
+</div>
+<!-- Cooking -->
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group cursor-pointer">
+<div class="aspect-w-16 aspect-h-12 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=Professional%20stainless%20steel%20gas%20range%20with%20multiple%20burners%20and%20convection%20oven%20in%20luxury%20kitchen%20setting%20with%20granite%20countertops%20and%20modern%20design%20elements&width=400&height=300&seq=cat003&orientation=landscape" alt="Cooking Appliances" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Cooking</h3>
+<p class="text-gray-600 mb-4">Professional-grade ranges, ovens, and cooktops</p>
+<button class="text-primary font-medium hover:text-secondary transition-colors">Explore Category →</button>
+</div>
+</div>
+<!-- Dishwasher -->
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group cursor-pointer">
+<div class="aspect-w-16 aspect-h-12 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=Built-in%20stainless%20steel%20dishwasher%20with%20open%20door%20showing%20multiple%20racks%20and%20spray%20arms%20in%20contemporary%20kitchen%20with%20clean%20dishes%20and%20modern%20design&width=400&height=300&seq=cat004&orientation=landscape" alt="Dishwashers" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Dishwashers</h3>
+<p class="text-gray-600 mb-4">Quiet and efficient cleaning for spotless dishes</p>
+<button class="text-primary font-medium hover:text-secondary transition-colors">Explore Category →</button>
+</div>
+</div>
+<!-- Air Conditions -->
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group cursor-pointer">
+<div class="aspect-w-16 aspect-h-12 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=Modern%20white%20wall-mounted%20air%20conditioning%20unit%20in%20contemporary%20living%20room%20with%20remote%20control%20energy%20efficient%20cooling%20system%20clean%20minimalist%20design&width=400&height=300&seq=cat005&orientation=landscape" alt="Air Conditioners" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Air Conditions</h3>
+<p class="text-gray-600 mb-4">Climate control solutions for year-round comfort</p>
+<button class="text-primary font-medium hover:text-secondary transition-colors">Explore Category →</button>
+</div>
+</div>
+<!-- Clearance -->
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group cursor-pointer">
+<div class="aspect-w-16 aspect-h-12 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=Various%20discounted%20home%20appliances%20with%20sale%20tags%20and%20price%20reduction%20labels%20in%20showroom%20setting%20including%20refrigerator%20washer%20and%20cooking%20appliances%20clearance%20sale&width=400&height=300&seq=cat006&orientation=landscape" alt="Clearance Items" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Clearance</h3>
+<p class="text-gray-600 mb-4">Great deals on quality appliances and floor models</p>
+<button class="text-primary font-medium hover:text-secondary transition-colors">Explore Category →</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Specials Carousel -->
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Featured Latest Specials</h2>
+<p class="text-lg text-gray-600 max-w-2xl mx-auto">Don't miss out on our exclusive deals and limited-time offers on premium appliances</p>
+</div>
+<div class="relative">
+<div class="carousel-container overflow-hidden">
+<div class="flex transition-transform duration-500" id="specialsCarousel">
+<!-- Special 1 -->
+<div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-4">
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=Premium%20stainless%20steel%20kitchen%20appliance%20package%20with%20refrigerator%20range%20dishwasher%20and%20microwave%20in%20modern%20showroom%20with%20sale%20banner%20and%20discount%20pricing&width=400&height=250&seq=special001&orientation=landscape" alt="Kitchen Package Deal" class="w-full h-48 object-cover">
+<div class="p-6">
+<div class="bg-red-100 text-red-800 text-sm font-semibold px-3 py-1 rounded-full inline-block mb-3">Save $2,000</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Complete Kitchen Package</h3>
+<p class="text-gray-600 mb-4">Get the full kitchen makeover with our premium appliance bundle including refrigerator, range, dishwasher, and microwave.</p>
+<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-secondary transition-colors whitespace-nowrap">Read More</button>
+</div>
+</div>
+</div>
+<!-- Special 2 -->
+<div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-4">
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=Energy%20efficient%20front%20loading%20washer%20and%20dryer%20pair%20in%20modern%20laundry%20room%20with%20energy%20star%20rating%20and%20rebate%20offer%20promotional%20display&width=400&height=250&seq=special002&orientation=landscape" alt="Laundry Pair Special" class="w-full h-48 object-cover">
+<div class="p-6">
+<div class="bg-green-100 text-green-800 text-sm font-semibold px-3 py-1 rounded-full inline-block mb-3">Energy Rebate</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Laundry Pair Special</h3>
+<p class="text-gray-600 mb-4">Energy Star certified washer and dryer set with manufacturer rebates and free installation included.</p>
+<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-secondary transition-colors whitespace-nowrap">Read More</button>
+</div>
+</div>
+</div>
+<!-- Special 3 -->
+<div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-4">
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=Smart%20home%20appliances%20with%20WiFi%20connectivity%20including%20smart%20refrigerator%20and%20range%20with%20digital%20displays%20and%20mobile%20app%20control%20technology%20showcase&width=400&height=250&seq=special003&orientation=landscape" alt="Smart Appliance Deal" class="w-full h-48 object-cover">
+<div class="p-6">
+<div class="bg-blue-100 text-blue-800 text-sm font-semibold px-3 py-1 rounded-full inline-block mb-3">Smart Home</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Smart Appliance Bundle</h3>
+<p class="text-gray-600 mb-4">Upgrade to smart technology with WiFi-enabled appliances that you can control from anywhere.</p>
+<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-secondary transition-colors whitespace-nowrap">Read More</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Carousel Navigation -->
+<button class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white rounded-full p-2 shadow-lg hover:shadow-xl transition-shadow" id="prevSpecial">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-arrow-left-line text-gray-600"></i>
+</div>
+</button>
+<button class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white rounded-full p-2 shadow-lg hover:shadow-xl transition-shadow" id="nextSpecial">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-arrow-right-line text-gray-600"></i>
+</div>
+</button>
+</div>
+</div>
+</section>
+<!-- Brand Carousel -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Trusted Brand Partners</h2>
+<p class="text-lg text-gray-600 max-w-2xl mx-auto">We partner with the world's leading appliance manufacturers to bring you the best quality and innovation</p>
+</div>
+<div class="relative">
+<div class="overflow-hidden">
+<div class="flex transition-transform duration-500" id="brandsCarousel">
+<div class="flex space-x-12 items-center justify-center w-full">
+<div class="flex items-center space-x-3 px-6">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-home-line text-3xl text-gray-600"></i>
+</div>
+<span class="text-xl font-semibold text-gray-700">Whirlpool</span>
+</div>
+<div class="flex items-center space-x-3 px-6">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-star-line text-3xl text-gray-600"></i>
+</div>
+<span class="text-xl font-semibold text-gray-700">Samsung</span>
+</div>
+<div class="flex items-center space-x-3 px-6">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-lightning-line text-3xl text-gray-600"></i>
+</div>
+<span class="text-xl font-semibold text-gray-700">LG</span>
+</div>
+<div class="flex items-center space-x-3 px-6">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-shield-line text-3xl text-gray-600"></i>
+</div>
+<span class="text-xl font-semibold text-gray-700">GE</span>
+</div>
+<div class="flex items-center space-x-3 px-6">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-award-line text-3xl text-gray-600"></i>
+</div>
+<span class="text-xl font-semibold text-gray-700">Bosch</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Request Quote -->
+<section class="py-20 bg-gray-50">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Request a Quote</h2>
+<p class="text-lg text-gray-600 max-w-2xl mx-auto">Get personalized pricing for your appliance needs. Our experts will help you find the perfect solutions for your home.</p>
+</div>
+<div class="bg-white rounded-2xl shadow-lg p-8">
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Enter your full name">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+<input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Enter your email">
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Address</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Street address">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">City</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="City">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">State</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="State">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Zip Code</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Zip">
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Comments</label>
+<textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Tell us about your appliance needs..."></textarea>
+</div>
+<div class="text-center">
+<button type="submit" class="bg-primary text-white px-8 py-3 !rounded-button hover:bg-secondary transition-colors text-lg font-semibold whitespace-nowrap">Submit Request</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Industries Section -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Industries We Serve</h2>
+<p class="text-lg text-gray-600 max-w-2xl mx-auto">From residential homes to commercial establishments, we provide appliance solutions for every need</p>
+</div>
+<div class="grid lg:grid-cols-2 gap-12">
+<!-- Residential -->
+<div class="bg-gray-50 rounded-2xl p-8">
+<div class="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center mb-6">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-home-4-line text-white text-2xl"></i>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Residential</h3>
+<p class="text-gray-600 mb-6">Transform your home with our comprehensive selection of kitchen and laundry appliances. From compact apartments to luxury homes, we have solutions that fit your space and lifestyle.</p>
+<ul class="space-y-2 text-gray-600">
+<li class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-check-line text-primary"></i>
+</div>
+Kitchen appliance packages
+</li>
+<li class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-check-line text-primary"></i>
+</div>
+Laundry room solutions
+</li>
+<li class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-check-line text-primary"></i>
+</div>
+Smart home integration
+</li>
+</ul>
+</div>
+<!-- Commercial -->
+<div class="bg-gray-50 rounded-2xl p-8">
+<div class="w-16 h-16 bg-secondary rounded-2xl flex items-center justify-center mb-6">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-building-line text-white text-2xl"></i>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Commercial</h3>
+<p class="text-gray-600 mb-6">Equip your business with professional-grade appliances designed for high-volume use. We serve restaurants, hotels, laundromats, and multi-family housing complexes.</p>
+<ul class="space-y-2 text-gray-600">
+<li class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-check-line text-secondary"></i>
+</div>
+Commercial kitchen equipment
+</li>
+<li class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-check-line text-secondary"></i>
+</div>
+Multi-unit laundry systems
+</li>
+<li class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-check-line text-secondary"></i>
+</div>
+Volume pricing & service contracts
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Company Expertise Banner -->
+<section class="relative py-20 overflow-hidden">
+<div class="absolute inset-0" style="background-image: url('https://readdy.ai/api/search-image?query=Professional%20appliance%20service%20team%20in%20modern%20showroom%20with%20various%20home%20appliances%20displaying%20expertise%20and%20quality%20service%20with%20tools%20and%20equipment%20clean%20organized%20workspace&width=1920&height=600&seq=expertise001&orientation=landscape')"></div>
+<div class="absolute inset-0 bg-primary bg-opacity-90"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+<h2 class="text-4xl lg:text-5xl font-bold mb-6">25+ Years of Appliance Expertise</h2>
+<p class="text-xl lg:text-2xl mb-8 max-w-3xl mx-auto">Trusted by thousands of customers for quality products, professional installation, and exceptional service that keeps your appliances running smoothly for years to come.</p>
+<button class="bg-white text-primary px-8 py-4 !rounded-button hover:bg-gray-100 transition-colors text-lg font-semibold whitespace-nowrap">Learn More About Us</button>
+</div>
+</section>
+<!-- Count-up Statistics -->
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+<div>
+<div class="text-4xl lg:text-5xl font-bold text-primary mb-2 count-up" data-target="15000">0</div>
+<div class="text-lg font-medium text-gray-700">Happy Customers</div>
+</div>
+<div>
+<div class="text-4xl lg:text-5xl font-bold text-primary mb-2 count-up" data-target="25">0</div>
+<div class="text-lg font-medium text-gray-700">Years Experience</div>
+</div>
+<div>
+<div class="text-4xl lg:text-5xl font-bold text-primary mb-2 count-up" data-target="500">0</div>
+<div class="text-lg font-medium text-gray-700">Products Available</div>
+</div>
+<div>
+<div class="text-4xl lg:text-5xl font-bold text-primary mb-2 count-up" data-target="50">0</div>
+<div class="text-lg font-medium text-gray-700">Service Areas</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Get in Touch</h2>
+<p class="text-lg text-gray-600 max-w-2xl mx-auto">Ready to upgrade your home appliances? Contact us today for expert advice and personalized service.</p>
+</div>
+<div class="grid lg:grid-cols-2 gap-12">
+<!-- Company Info -->
+<div class="space-y-8">
+<div>
+<h3 class="text-2xl font-bold text-gray-900 mb-6">Visit Our Showroom</h3>
+<div class="space-y-4">
+<div class="flex items-start">
+<div class="w-6 h-6 flex items-center justify-center mr-4 mt-1">
+<i class="ri-map-pin-line text-primary text-xl"></i>
+</div>
+<div>
+<div class="font-medium text-gray-900">Address</div>
+<div class="text-gray-600">1234 Appliance Boulevard<br>Quality City, QC 12345</div>
+</div>
+</div>
+<div class="flex items-start">
+<div class="w-6 h-6 flex items-center justify-center mr-4 mt-1">
+<i class="ri-phone-line text-primary text-xl"></i>
+</div>
+<div>
+<div class="font-medium text-gray-900">Phone</div>
+<div class="text-gray-600">(555) 123-4567</div>
+</div>
+</div>
+<div class="flex items-start">
+<div class="w-6 h-6 flex items-center justify-center mr-4 mt-1">
+<i class="ri-mail-line text-primary text-xl"></i>
+</div>
+<div>
+<div class="font-medium text-gray-900">Email</div>
+<div class="text-gray-600">info@qualityhomeappliances.com</div>
+</div>
+</div>
+<div class="flex items-start">
+<div class="w-6 h-6 flex items-center justify-center mr-4 mt-1">
+<i class="ri-time-line text-primary text-xl"></i>
+</div>
+<div>
+<div class="font-medium text-gray-900">Hours</div>
+<div class="text-gray-600">
+Mon-Fri: 9:00 AM - 7:00 PM<br>
+Sat: 9:00 AM - 6:00 PM<br>
+Sun: 11:00 AM - 5:00 PM
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="bg-gray-50 rounded-2xl p-8">
+<h3 class="text-2xl font-bold text-gray-900 mb-6">Send us a Message</h3>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="John">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Smith">
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+<input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="john.smith@email.com">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Phone</label>
+<input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="(555) 123-4567">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+<textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="How can we help you?"></textarea>
+</div>
+<button type="submit" class="w-full bg-primary text-white py-3 !rounded-button hover:bg-secondary transition-colors font-semibold whitespace-nowrap">Send Message</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-16">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-8 mb-12">
+<!-- Logo & Mission -->
+<div class="lg:col-span-2">
+<img src="https://static.readdy.ai/image/02fde3b4eac2bf00b6cd4027ed670d09/2d890a95f7bf634fad2a26488721161d.jpeg" alt="QHA Quality Home Appliances" class="h-12 w-auto mb-4">
+<p class="text-gray-300 mb-6 max-w-md">Transforming homes with premium appliances and exceptional service. Your trusted partner for quality, reliability, and innovation in home solutions.</p>
+<div class="flex space-x-4">
+<a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-facebook-fill"></i>
+</div>
+</a>
+<a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-twitter-fill"></i>
+</div>
+</a>
+<a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-instagram-fill"></i>
+</div>
+</a>
+<a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-linkedin-fill"></i>
+</div>
+</a>
+</div>
+</div>
+<!-- Contact Info -->
+<div>
+<h3 class="text-lg font-semibold mb-4">Contact Information</h3>
+<div class="space-y-3 text-gray-300">
+<div class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-map-pin-line"></i>
+</div>
+<span>1234 Appliance Boulevard<br>Quality City, QC 12345</span>
+</div>
+<div class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-phone-line"></i>
+</div>
+<span>(555) 123-4567</span>
+</div>
+<div class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-mail-line"></i>
+</div>
+<span>info@qualityhomeappliances.com</span>
+</div>
+</div>
+</div>
+<!-- Email Subscribe -->
+<div>
+<h3 class="text-lg font-semibold mb-4">Stay Updated</h3>
+<p class="text-gray-300 mb-4">Subscribe to our newsletter for the latest deals and appliance tips.</p>
+<div class="flex">
+<input type="email" placeholder="Your email" class="flex-1 px-4 py-2 bg-gray-800 border border-gray-700 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent text-white">
+<button class="bg-primary px-4 py-2 rounded-r-lg hover:bg-secondary transition-colors whitespace-nowrap">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-send-plane-line"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+<!-- Copyright -->
+<div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+<p>&copy; 2024 Quality Home Appliances. All rights reserved. | Privacy Policy | Terms of Service</p>
+</div>
+</div>
+</footer>
+<!-- Live Chat Popup -->
+<div class="fixed bottom-6 right-6 z-50">
+<button class="bg-primary text-white p-4 rounded-full shadow-lg hover:bg-secondary transition-colors" id="chatToggle">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-message-3-line text-xl"></i>
+</div>
+</button>
+<div class="absolute bottom-16 right-0 w-80 bg-white rounded-lg shadow-xl border border-gray-200 hidden" id="chatPopup">
+<div class="bg-primary text-white p-4 rounded-t-lg">
+<div class="flex items-center justify-between">
+<h3 class="font-semibold">Live Chat Support</h3>
+<button id="chatClose">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-close-line"></i>
+</div>
+</button>
+</div>
+</div>
+<div class="p-4">
+<div class="bg-gray-100 rounded-lg p-3 mb-4">
+<p class="text-sm text-gray-700">Hi! How can we help you with your appliance needs today?</p>
+</div>
+<div class="flex">
+<input type="text" placeholder="Type your message..." class="flex-1 px-3 py-2 border border-gray-300 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+<button class="bg-primary text-white px-3 py-2 rounded-r-lg hover:bg-secondary transition-colors">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-send-plane-line"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script id="carousel-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+let currentSpecialSlide = 0;
+const specialsCarousel = document.getElementById('specialsCarousel');
+const totalSpecialSlides = 3;
+function moveSpecialSlide(direction) {
+currentSpecialSlide += direction;
+if (currentSpecialSlide >= totalSpecialSlides) currentSpecialSlide = 0;
+if (currentSpecialSlide < 0) currentSpecialSlide = totalSpecialSlides - 1;
+const translateX = -currentSpecialSlide * (100 / 3);
+specialsCarousel.style.transform = `translateX(${translateX}%)`;
+}
+document.getElementById('prevSpecial').addEventListener('click', () => moveSpecialSlide(-1));
+document.getElementById('nextSpecial').addEventListener('click', () => moveSpecialSlide(1));
+setInterval(() => moveSpecialSlide(1), 5000);
+});
+</script>
+<script id="count-up-animation">
+document.addEventListener('DOMContentLoaded', function() {
+const countElements = document.querySelectorAll('.count-up');
+let hasAnimated = false;
+function animateCount(element) {
+const target = parseInt(element.getAttribute('data-target'));
+const duration = 2000;
+const step = target / (duration / 16);
+let current = 0;
+const timer = setInterval(() => {
+current += step;
+if (current >= target) {
+current = target;
+clearInterval(timer);
+}
+element.textContent = Math.floor(current).toLocaleString();
+}, 16);
+}
+function checkScroll() {
+if (hasAnimated) return;
+const countSection = document.querySelector('.count-up').closest('section');
+const rect = countSection.getBoundingClientRect();
+if (rect.top < window.innerHeight && rect.bottom > 0) {
+hasAnimated = true;
+countElements.forEach(element => {
+setTimeout(() => animateCount(element), Math.random() * 500);
+});
+}
+}
+window.addEventListener('scroll', checkScroll);
+checkScroll();
+});
+</script>
+<script id="chat-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+const chatToggle = document.getElementById('chatToggle');
+const chatPopup = document.getElementById('chatPopup');
+const chatClose = document.getElementById('chatClose');
+chatToggle.addEventListener('click', function() {
+chatPopup.classList.toggle('hidden');
+});
+chatClose.addEventListener('click', function() {
+chatPopup.classList.add('hidden');
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'sEVS6La6QTHJStO38A095Q';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
